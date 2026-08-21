@@ -18,7 +18,7 @@ import csv
 import math
 import os
 
-os.environ.setdefault("MPLBACKEND", "Agg")
+os.environ["MPLBACKEND"] = "Agg"
 os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "3")
 import sys
 from collections import Counter, defaultdict
