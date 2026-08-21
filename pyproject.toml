@@ -1,12 +1,12 @@
 [project]
 name = "hydramp-starter-kit"
 version = "0.1.0"
-description = "AMP Challenge 2027 baseline starter kit: HydrAMP default-settings library generator"
+description = "Deterministic hybrid generative submission for AMP Challenge 2027"
 readme = "README.md"
 requires-python = ">=3.8,<3.9"
 license = { file = "LICENSE" }
 authors = [
-    { name = "Paulina Szymczak", email = "szymczak.pau@gmail.com" },
+    { name = "Nyida Gyal" },
 ]
 dependencies = [
     # HydrAMP inference code, pinned to the published archival repo.
@@ -30,7 +30,7 @@ dependencies = [
 
 [project.scripts]
 # HydrAMP is strain-agnostic, so the baseline exposes the broad-spectrum entry point only.
-generate_broad_spectrum = "hydramp_starter_kit.generate:main"
+generate = "hydramp_starter_kit.generate:main"
 
 [tool.uv.sources]
 hydramp = { git = "https://github.com/szczurek-lab/hydramp", rev = "6590d2f4c2963f25d30669052a4c4a857e0e7279" }
